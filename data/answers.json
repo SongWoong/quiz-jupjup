@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:14:33.267Z",
+  "generatedAt": "2026-11-28T18:51:47.957Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 72
+      "items": 71
     }
   ],
   "apps": [
@@ -48,18 +48,12 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "11월 28일",
-      "updatedAt": "2026-11-28T01:01:00.000+09:00",
+      "dateLabel": "11월 29일",
+      "updatedAt": "2026-11-29T01:01:00.000+09:00",
       "items": [
         {
-          "question": "2026 KBO 리그 시상식에서 MVP로 김도영 선수가 선정되었습니다. 통산 몇 번째 MVP 수상일까요?",
-          "answer": "두 번째",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "한국투자증권 제휴 발행어음(1년) 특판 상품의 최대 연수익률(세전)은 몇 %일까요?",
-          "answer": "5.0%",
+          "question": "2026 KBO 리그 시상식에서 4년 연속 좌익수 수비상을 받은 외국인 선수는 누구일까요?",
+          "answer": "기예르모 에레디아",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -82,18 +76,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "11월 28일",
-      "updatedAt": "2026-11-28T01:02:00.000+09:00",
+      "dateLabel": "11월 29일",
+      "updatedAt": "2026-11-29T01:02:00.000+09:00",
       "items": [
         {
-          "question": "해외 ATM 이용 시 수수료를 면제받을 수 있는 카드는 무엇일까요?",
-          "answer": "트래블러스 체크카드",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "신혼부부 버팀목 전세자금대출을 받을 수 있는 대상은 무엇일까요?",
-          "answer": "혼인기간 7년 이내",
+          "question": "중국의 3대 주요 거래소가 아닌 것은 무엇일까요?",
+          "answer": "충칭거래소",
           "pending": false,
           "source": "luckyquiz3"
         }
