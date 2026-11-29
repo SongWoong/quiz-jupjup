@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:51:47.957Z",
+  "generatedAt": "2026-11-29T00:29:44.479Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 71
+      "items": 72
     }
   ],
   "apps": [
@@ -54,6 +54,12 @@
         {
           "question": "2026 KBO 리그 시상식에서 4년 연속 좌익수 수비상을 받은 외국인 선수는 누구일까요?",
           "answer": "기예르모 에레디아",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "신용카드 결제계좌를 신한은행으로 바꾸면 신한은행 금융수수료를 3개월간 면제받을 수 있다?",
+          "answer": "O",
           "pending": false,
           "source": "luckyquiz3"
         }
