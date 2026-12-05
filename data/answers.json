@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:31:06.362Z",
+  "generatedAt": "2026-12-05T17:05:27.259Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 82
+      "items": 81
     }
   ],
   "apps": [
@@ -60,18 +60,12 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 5일",
-      "updatedAt": "2026-12-05T01:01:00.000+09:00",
+      "dateLabel": "12월 6일",
+      "updatedAt": "2026-12-06T01:01:00.000+09:00",
       "items": [
         {
-          "question": "NC 다이노스와 재계약한 토다 나츠키가 KBO리그에 오기전 몸담았던 일본 프로야구 구단은 어디일까요?",
-          "answer": "요미우리 자이언츠",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "만 19세 이상만 교통비 환급이 가능했던 모두의카드, 청소년까지 혜택이 확대되었어요. 만 몇 세 이상부터 환급받을 수 있을까요?",
-          "answer": "만 13세",
+          "question": "주자가 루상에 있을 때, 투수가 투구 동작이나 견제 동작에서 규정을 위반하여 자주에게 한 루씩 진루 권한이 주어지는 반칙은 무엇일까요?",
+          "answer": "보크",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -94,18 +88,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 5일",
-      "updatedAt": "2026-12-05T01:02:00.000+09:00",
+      "dateLabel": "12월 6일",
+      "updatedAt": "2026-12-06T01:02:00.000+09:00",
       "items": [
         {
-          "question": "'KB Pay 선물은 PICK! 행운은 시크릿!' 이벤트에서 추첨을 통해 받을 수 있는 시크릿 모바일 금액권은 얼마 상당일까요?",
-          "answer": "100만원",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "자원봉사자의 헌신과 노고를 기리고 봉사활동을 장려하기 위해 지정된 '자원 봉사자의 날'을 지정한 기관은 어느 곳일까요?",
-          "answer": "UN",
+          "question": "연금저축과 IRP 두 계좌를 합쳐 연간 납입액 최대 O백만원까지 세액공제를 받을 수 있다.",
+          "answer": "9",
           "pending": false,
           "source": "luckyquiz3"
         }
