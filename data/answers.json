@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:50:38.107Z",
+  "generatedAt": "2026-12-05T07:31:06.362Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 81
+      "items": 82
     }
   ],
   "apps": [
@@ -97,6 +97,12 @@
       "dateLabel": "12월 5일",
       "updatedAt": "2026-12-05T01:02:00.000+09:00",
       "items": [
+        {
+          "question": "'KB Pay 선물은 PICK! 행운은 시크릿!' 이벤트에서 추첨을 통해 받을 수 있는 시크릿 모바일 금액권은 얼마 상당일까요?",
+          "answer": "100만원",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
         {
           "question": "자원봉사자의 헌신과 노고를 기리고 봉사활동을 장려하기 위해 지정된 '자원 봉사자의 날'을 지정한 기관은 어느 곳일까요?",
           "answer": "UN",
