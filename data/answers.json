@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:18:14.797Z",
+  "generatedAt": "2026-12-06T17:00:02.111Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 82
+      "items": 83
     }
   ],
   "apps": [
@@ -36,12 +36,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 6일",
-      "updatedAt": "2026-12-06T01:01:00.000+09:00",
+      "dateLabel": "12월 7일",
+      "updatedAt": "2026-12-07T01:01:00.000+09:00",
       "items": [
         {
-          "question": "주자가 루상에 있을 때, 투수가 투구 동작이나 견제 동작에서 규정을 위반하여 자주에게 한 루씩 진루 권한이 주어지는 반칙은 무엇일까요?",
-          "answer": "보크",
+          "question": "12월 8일 시상식에서 공개되는 골든글러브 수상자는 누구의 투표로 결정될까요?",
+          "answer": "야구 미디어 관계자",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "커피 한 잔 할래요?♪ 둘이 마셔도 한 잔 가격! 지갑은 가볍게, 마음은 따뜻하게 채워주는 스타벅스 Tops쿠폰 혜택은?",
+          "answer": "아메리카노 1+1",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -64,18 +70,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 6일",
-      "updatedAt": "2026-12-06T01:02:00.000+09:00",
+      "dateLabel": "12월 7일",
+      "updatedAt": "2026-12-07T01:02:00.000+09:00",
       "items": [
         {
-          "question": "겨울철에도 주의해야 하는 노로바이러스의 주요 감염 경로에 해당하지 않는 것은 무엇일까요?",
-          "answer": "해충에 의한 감염",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "연금저축과 IRP 두 계좌를 합쳐 연간 납입액 최대 O백만원까지 세액공제를 받을 수 있다.",
-          "answer": "9",
+          "question": "KB아동수당통장에서 최고 연 3.1% 우대금리를 받을 수 있는 우대 조건이 아닌 것은 무엇일까요?",
+          "answer": "자동이체 우대금리",
           "pending": false,
           "source": "luckyquiz3"
         }
