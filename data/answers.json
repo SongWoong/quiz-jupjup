@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:36:06.715Z",
+  "generatedAt": "2026-12-09T20:39:45.864Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -17,11 +17,17 @@
       "id": "cashwalk",
       "label": "캐시워크",
       "dateLabel": "12월 9일",
-      "updatedAt": "2026-12-09T11:54:00.000+09:00",
+      "updatedAt": "2026-12-09T20:54:00.000+09:00",
       "items": [
         {
           "question": "르까프 웜핏 방한 패딩부츠의 굽높이는 00 mm 입니다. 00에 들어갈 숫자는 무엇일까요?",
           "answer": "30",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "오늘 단 하루 컷슬린데일리 0kcal 보리차 340ml 48병이 단 한 번도 없던 파격가 25,500원! 이 제품은 ㅇ카페인, ㅇ라벨, ㅇ첨가로 건강하게 수분을 충전할 수 있는 제품입니다. 놓치면 다시 없어요! ㅇ안에 들어갈 말은 무엇일까요?",
+          "answer": "무",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -30,18 +36,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 9일",
-      "updatedAt": "2026-12-09T01:01:00.000+09:00",
+      "dateLabel": "12월 10일",
+      "updatedAt": "2026-12-10T01:01:00.000+09:00",
       "items": [
         {
-          "question": "KBO 리그에서 신인상과 골든글러브를 같은 해에 수상한 적이 있는 선수는?",
-          "answer": "류현진",
+          "question": "2026 골든글러브 유격수 부문을 수상한 박성한 선수는 SK와이번스 시절을 포함한 SSG 랜더스 구단 역사상 몇 번째 유격수 부문 골든글러브 수상자일까요?",
+          "answer": "첫 번째",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "12월 아모레 세일 페스타에서 Tops 쿠폰 등록 시 랜덤으로 받을 수 있는 사은품은?",
-          "answer": "겔 마스크",
+          "question": "신한 SOL페이 퀴즈팡팡 12월 제휴 혜택은 무엇일까요?",
+          "answer": "5천원 캐시백",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -64,18 +70,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 9일",
-      "updatedAt": "2026-12-09T01:02:00.000+09:00",
+      "dateLabel": "12월 10일",
+      "updatedAt": "2026-12-10T01:02:00.000+09:00",
       "items": [
         {
-          "question": "KB Pay에서 부동산 시세를 조회할 수 있는 KB부동산 서비스 메뉴는 무엇일까요?",
-          "answer": "시세 간편조회",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "연말정산에서 신용카드와 체크카드 사용액은 연간 총 급여액의 OO%를 초과한 금액부터 소득공제를 받을 수 있다",
-          "answer": "25",
+          "question": "KB스타뱅킹 주민등록증 모바일확인서비스는 본인 명의 스마트폰 1대에서 이용할 수 있다.",
+          "answer": "O",
           "pending": false,
           "source": "luckyquiz3"
         }
