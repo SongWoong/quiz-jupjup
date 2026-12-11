@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:26:23.569Z",
+  "generatedAt": "2026-12-11T03:19:09.868Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,25 +9,19 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 83
+      "items": 82
     }
   ],
   "apps": [
     {
       "id": "cashwalk",
       "label": "캐시워크",
-      "dateLabel": "12월 9일",
-      "updatedAt": "2026-12-09T20:54:00.000+09:00",
+      "dateLabel": "12월 10일",
+      "updatedAt": "2026-12-10T20:54:00.000+09:00",
       "items": [
         {
-          "question": "르까프 웜핏 방한 패딩부츠의 굽높이는 00 mm 입니다. 00에 들어갈 숫자는 무엇일까요?",
-          "answer": "30",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "오늘 단 하루 컷슬린데일리 0kcal 보리차 340ml 48병이 단 한 번도 없던 파격가 25,500원! 이 제품은 ㅇ카페인, ㅇ라벨, ㅇ첨가로 건강하게 수분을 충전할 수 있는 제품입니다. 놓치면 다시 없어요! ㅇ안에 들어갈 말은 무엇일까요?",
-          "answer": "무",
+          "question": "단 3시간 한정! 캐시딜 제로딜 역대급 특가 오픈! 🔥 매일 사용하는 치약도 맞춤 케어로! 뷰카 잇몸케어 or 시린이케어 치약 4개를 파격 특가에 만나보세요. 잇몸케어 치약 1개 추가 증정 혜택까지! 시린 치아를 위한 맞춤 케어, 뷰카 시린이케어 치약은 ○○○○○향입니다. 빈칸에 들어갈 단어는 무엇일까요? 힌트 : ㅋㄹㅅㅁㅌ",
+          "answer": "클래식민트",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -36,18 +30,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 10일",
-      "updatedAt": "2026-12-10T01:01:00.000+09:00",
+      "dateLabel": "12월 11일",
+      "updatedAt": "2026-12-11T01:01:00.000+09:00",
       "items": [
         {
-          "question": "2026 골든글러브 유격수 부문을 수상한 박성한 선수는 SK와이번스 시절을 포함한 SSG 랜더스 구단 역사상 몇 번째 유격수 부문 골든글러브 수상자일까요?",
-          "answer": "첫 번째",
+          "question": "오늘은 KBO 창립 45주년입니다. 1981년 12월 11일 창립 총회를 열고 출범한 KBO의 현재 정식 명칭은?",
+          "answer": "한국야구위원회",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "신한 SOL페이 퀴즈팡팡 12월 제휴 혜택은 무엇일까요?",
-          "answer": "5천원 캐시백",
+          "question": "올겨울 유럽 여행, 신한카드로 예약하면 최대 10% 할인 혜택을 받을 수 있다?",
+          "answer": "O",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -88,12 +82,18 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 10일",
-      "updatedAt": "2026-12-10T01:02:00.000+09:00",
+      "dateLabel": "12월 11일",
+      "updatedAt": "2026-12-11T01:02:00.000+09:00",
       "items": [
         {
-          "question": "KB스타뱅킹 주민등록증 모바일확인서비스는 본인 명의 스마트폰 1대에서 이용할 수 있다.",
-          "answer": "O",
+          "question": "정부지원 교통비 환급혜택을 받을 수 있는 체크카드는 무엇일까요?",
+          "answer": "KB 모두의카드 체크카드",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "주민등록표 등·초본에서 세대주와 배우자를 뺀 가족은 모두 세대원, 그 외는 OOO으로 표시된다",
+          "answer": "동거인",
           "pending": false,
           "source": "luckyquiz3"
         }
