@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:43:51.433Z",
+  "generatedAt": "2026-12-12T10:59:07.979Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 79
+      "items": 80
     }
   ],
   "apps": [
@@ -67,6 +67,12 @@
       "dateLabel": "12월 12일",
       "updatedAt": "2026-12-12T01:02:00.000+09:00",
       "items": [
+        {
+          "question": "‘산타의 4주 선물 배달! 매주 열리는 선물보따리’ 이벤트에서 1주차에 추첨을 통해 받을 수 있는 경품은 무엇일까요?",
+          "answer": "올리브영 3만원권",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
         {
           "question": "KB모바일OOO는 별도 앱 설치없이 모바일웹에서 금융상품 가입과 은행 업무를 처리할 수 있는 서비스이다",
           "answer": "브랜치",
