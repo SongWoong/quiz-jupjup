@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:46:34.933Z",
+  "generatedAt": "2026-12-13T17:27:05.351Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 81
+      "items": 78
     }
   ],
   "apps": [
@@ -30,18 +30,12 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 13일",
-      "updatedAt": "2026-12-13T01:01:00.000+09:00",
+      "dateLabel": "12월 14일",
+      "updatedAt": "2026-12-14T01:01:00.000+09:00",
       "items": [
         {
-          "question": "삼성 라이온즈 박승규 선수가 오늘 결혼합니다. 같은 운동선수인 신부 김선우 선수는 어떤 종목의 국가대표일까요?",
-          "answer": "근대5종",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "1원 결제로 연말 선물 당첨 기회가 생기는 '디스커버 SOL께요!' 이벤트의 경품이 아닌 것은?",
-          "answer": "마샬 스피커",
+          "question": "다음 중 메이저리그 구단은 있지만 현재 NBA 구단은 없는 미국의 도시는?",
+          "answer": "시애틀",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -64,18 +58,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 13일",
-      "updatedAt": "2026-12-13T01:02:00.000+09:00",
+      "dateLabel": "12월 14일",
+      "updatedAt": "2026-12-14T01:02:00.000+09:00",
       "items": [
         {
-          "question": "부동산 거래신고는 매매계약 체결일로부터 OO일 이내에 해야 한다.",
-          "answer": "30",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "부동산 거래신고는 매매계약 체결일로부터 OO일 이내에 해야한다",
-          "answer": "30",
+          "question": "전세사기 최소보장제는 피해자가 돌려받은 보증금이 O분의 1에 미치지 않으면, 부족한 돈을 정부가 보장하는 제도이다",
+          "answer": "3",
           "pending": false,
           "source": "luckyquiz3"
         }
