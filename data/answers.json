@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:59:07.979Z",
+  "generatedAt": "2026-12-13T02:46:34.933Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 80
+      "items": 81
     }
   ],
   "apps": [
@@ -30,18 +30,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 12일",
-      "updatedAt": "2026-12-12T01:01:00.000+09:00",
+      "dateLabel": "12월 13일",
+      "updatedAt": "2026-12-13T01:01:00.000+09:00",
       "items": [
         {
-          "question": "미국 프로야구 메이저리그가 노사협약 만료로 직장 폐쇄에 들어간 가운데 노사가 협상을 재개했습니다. 이번 협상의 최대 쟁점은 무엇일까요?",
-          "answer": "샐러리캡 도입",
+          "question": "삼성 라이온즈 박승규 선수가 오늘 결혼합니다. 같은 운동선수인 신부 김선우 선수는 어떤 종목의 국가대표일까요?",
+          "answer": "근대5종",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "오늘은 신한 SOL페이 땡겨요 Day! 최대 13,000원 할인받을 수 있는 오늘의 땡데이 브랜드는 무엇일까요?",
-          "answer": "bhc",
+          "question": "1원 결제로 연말 선물 당첨 기회가 생기는 '디스커버 SOL께요!' 이벤트의 경품이 아닌 것은?",
+          "answer": "마샬 스피커",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -64,18 +64,18 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 12일",
-      "updatedAt": "2026-12-12T01:02:00.000+09:00",
+      "dateLabel": "12월 13일",
+      "updatedAt": "2026-12-13T01:02:00.000+09:00",
       "items": [
         {
-          "question": "‘산타의 4주 선물 배달! 매주 열리는 선물보따리’ 이벤트에서 1주차에 추첨을 통해 받을 수 있는 경품은 무엇일까요?",
-          "answer": "올리브영 3만원권",
+          "question": "부동산 거래신고는 매매계약 체결일로부터 OO일 이내에 해야 한다.",
+          "answer": "30",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "KB모바일OOO는 별도 앱 설치없이 모바일웹에서 금융상품 가입과 은행 업무를 처리할 수 있는 서비스이다",
-          "answer": "브랜치",
+          "question": "부동산 거래신고는 매매계약 체결일로부터 OO일 이내에 해야한다",
+          "answer": "30",
           "pending": false,
           "source": "luckyquiz3"
         }
