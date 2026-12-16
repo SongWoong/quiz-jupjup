@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:17:51.832Z",
+  "generatedAt": "2026-12-16T21:39:45.798Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -36,18 +36,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 16일",
-      "updatedAt": "2026-12-16T01:01:00.000+09:00",
+      "dateLabel": "12월 17일",
+      "updatedAt": "2026-12-17T01:01:00.000+09:00",
       "items": [
         {
-          "question": "다음 중 KBO 골든글러브를 통산 10회 수상해 역대 최다 수상 공동 1위에 올라 있는 선수는?",
-          "answer": "이승엽",
+          "question": "급여클럽 플러스 회원에게 더 큰 혜택을 드리는 쏠가전에서 12월 진행 중인 윈터 BIG세일 기획전의 대상 가전은 무엇일까요?",
+          "answer": "에어드레서",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "메가MGC커피에서 신한 슈퍼SOL/SOL페이로 결제 시, 포인트 적립을 받으려면 최소 얼마 이상 결제해야 할까요?",
-          "answer": "1,000원",
+          "question": "해피오더 앱에서 신한 슈퍼SOL/SOL페이로 크리스마스 사전예약 제품 결제 시, 즉시할인 혜택은 얼마일까요?",
+          "answer": "2,000원",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -112,18 +112,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 16일",
-      "updatedAt": "2026-12-16T01:02:00.000+09:00",
+      "dateLabel": "12월 17일",
+      "updatedAt": "2026-12-17T01:02:00.000+09:00",
       "items": [
         {
-          "question": "전국 곳곳에서 열리는 크리스마스 축제! ‘KB의 생각’에서 소개하지 않은 축제 지역은 어디일까요?",
-          "answer": "여수",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "인천국제공항 외화 ATM에서 수령할 수 있는 통화가 아닌 것은 무엇일까요?",
-          "answer": "PHP",
+          "question": "노후된 구축 아파트를 매수해 재건축이 추진될 때까지 직접 거주하며 자산을 증식하는 부동산 투자 방식을 일컫는 신조어를 무엇이라고 할까요?",
+          "answer": "몸테크",
           "pending": false,
           "source": "luckyquiz3"
         }
