@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:28:13.630Z",
+  "generatedAt": "2026-12-17T21:08:26.327Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 77
+      "items": 78
     }
   ],
   "apps": [
@@ -102,6 +102,12 @@
         {
           "question": "다음 일본 프로야구 NPB 구단 중 돔구장이 아닌 야외 구장을 홈구장으로 사용하는 팀은?",
           "answer": "한신 타이거즈",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "앱테크 쇼핑 혜택으로 네이버스토어를 이용하면 기존 혜택은 물론 추가 혜택도 받을 수 있어요. 이 추가 혜택은 무엇일까요?",
+          "answer": "결제금액의 1% 포인트 적립",
           "pending": false,
           "source": "luckyquiz3"
         }
