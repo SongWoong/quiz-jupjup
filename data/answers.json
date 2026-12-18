@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:56:29.051Z",
+  "generatedAt": "2026-12-18T19:41:36.803Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 76
+      "items": 78
     }
   ],
   "apps": [
@@ -36,18 +36,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 18일",
-      "updatedAt": "2026-12-18T01:01:00.000+09:00",
+      "dateLabel": "12월 19일",
+      "updatedAt": "2026-12-19T01:01:00.000+09:00",
       "items": [
         {
-          "question": "다음 일본 프로야구 NPB 구단 중 돔구장이 아닌 야외 구장을 홈구장으로 사용하는 팀은?",
-          "answer": "한신 타이거즈",
+          "question": "2026년 12월 미국 야구 명예의 전당 입회가 확정된 인물로 현대야구 시대위원회 투표에서 만장일치로 선정된 감독은?",
+          "answer": "더스티 베이커",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "앱테크 쇼핑 혜택으로 네이버스토어를 이용하면 기존 혜택은 물론 추가 혜택도 받을 수 있어요. 이 추가 혜택은 무엇일까요?",
-          "answer": "결제금액의 1% 포인트 적립",
+          "question": "신한 슈퍼SOL로 결제하면 결제금액을 최대 100% 돌려받아요! 총 몇 명이 추첨을 통해 포인트를 받을 수 있을까요?",
+          "answer": "1,000명",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -70,12 +70,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 18일",
-      "updatedAt": "2026-12-18T01:02:00.000+09:00",
+      "dateLabel": "12월 19일",
+      "updatedAt": "2026-12-19T01:02:00.000+09:00",
       "items": [
         {
-          "question": "달러보험은 보험료를 달러로 납입하고, 보험금이나 만기 환급금도 달러로 받는 상품이다",
-          "answer": "O",
+          "question": "포트폴리오 OOOO은 달라진 자산 비중을 투자 목표에 맞게 조정하는 것을 말한다.",
+          "answer": "리밸런싱",
           "pending": false,
           "source": "luckyquiz3"
         }
