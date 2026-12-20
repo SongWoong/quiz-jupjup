@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:15:41.678Z",
+  "generatedAt": "2026-12-20T23:24:54.138Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 74
+      "items": 75
     }
   ],
   "apps": [
@@ -42,6 +42,12 @@
         {
           "question": "삼성 라이온즈와 2027시즌 아시아쿼터로 계약한 좌완투수 잭 오러클린의 국적은?",
           "answer": "호주",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "매력적인 브랜드를 특가로 선보이는 '디스커버 데이(D-Day)!' 12월 베스트 아이템 어워즈 상품이 아닌 것은 무엇일까요?",
+          "answer": "쌤소나이트 캐리어",
           "pending": false,
           "source": "luckyquiz3"
         }
