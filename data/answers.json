@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:24:02.561Z",
+  "generatedAt": "2026-12-20T19:15:41.678Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 75
+      "items": 74
     }
   ],
   "apps": [
@@ -36,18 +36,12 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 20일",
-      "updatedAt": "2026-12-20T01:01:00.000+09:00",
+      "dateLabel": "12월 21일",
+      "updatedAt": "2026-12-21T01:01:00.000+09:00",
       "items": [
         {
-          "question": "야구인 최초로 대한체육회가 선정한 2026 대한민국 스포츠영웅에 헌액된 선수는?",
-          "answer": "최동원",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "닭다리는 양보해도 할인은 못 참아! Tops 쿠폰에서 최대 5천원 할인 받을 수 있는 치킨 브랜드는 어디일까요?",
-          "answer": "bhc",
+          "question": "삼성 라이온즈와 2027시즌 아시아쿼터로 계약한 좌완투수 잭 오러클린의 국적은?",
+          "answer": "호주",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -70,18 +64,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 20일",
-      "updatedAt": "2026-12-20T01:02:00.000+09:00",
+      "dateLabel": "12월 21일",
+      "updatedAt": "2026-12-21T01:02:00.000+09:00",
       "items": [
         {
-          "question": "'연말연초 보너스 도착!' 이벤트에서 당첨될 수 있는 KB Pay 머니쿠폰의 최대 금액은 얼마일까요?",
-          "answer": "100만원",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "연말정산 예상 환급액을 확인할 수 있는 '연말정산 미리보기 서비스'를 이용할 수 있는 곳은 어디일까요?",
-          "answer": "홈택스",
+          "question": "세금을 매기는 대상인 소득에서 신용카드 사용액 등 일정 금액을 빼 세금을 줄이는 것을 무엇이라고 할까요?",
+          "answer": "1번 소득공제",
           "pending": false,
           "source": "luckyquiz3"
         }
