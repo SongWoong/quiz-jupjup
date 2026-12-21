@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:56:51.374Z",
+  "generatedAt": "2026-12-21T22:31:18.242Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 75
+      "items": 76
     }
   ],
   "apps": [
@@ -132,18 +132,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 21일",
-      "updatedAt": "2026-12-21T01:01:00.000+09:00",
+      "dateLabel": "12월 22일",
+      "updatedAt": "2026-12-22T01:01:00.000+09:00",
       "items": [
         {
-          "question": "삼성 라이온즈와 2027시즌 아시아쿼터로 계약한 좌완투수 잭 오러클린의 국적은?",
-          "answer": "호주",
+          "question": "2027 시즌을 앞두고 미국 본토에서 1차 스프링캠프를 진행할 예정인 KBO 구단은 두 곳입니다. LG 트윈스 외 나머지 한 곳은 어디일까요?",
+          "answer": "SSG",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "매력적인 브랜드를 특가로 선보이는 '디스커버 데이(D-Day)!' 12월 베스트 아이템 어워즈 상품이 아닌 것은 무엇일까요?",
-          "answer": "쌤소나이트 캐리어",
+          "question": "프리미엄 스팀다리미 로라스타와 함께하는 특별 공구 LIVE! 방송 중 구매 인증 시 3만 H.Point 추첨 적립 혜택까지 만나볼 수 있는데요. 이번 방송에서 로라스타의 프리미엄 스팀다리미를 소개하는 인플루언서는 누구일까요?",
+          "answer": "이제이쿡",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -184,18 +184,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 21일",
-      "updatedAt": "2026-12-21T01:02:00.000+09:00",
+      "dateLabel": "12월 22일",
+      "updatedAt": "2026-12-22T01:02:00.000+09:00",
       "items": [
         {
-          "question": "KB Pay 쇼핑 락토핏 골드·코어 구매 시 추가 10% 쿠폰과 함께 증정되는 사은품은 무엇일까요?",
-          "answer": "헬씨칸바이탈",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "세금을 매기는 대상인 소득에서 신용카드 사용액 등 일정 금액을 빼 세금을 줄이는 것을 무엇이라고 할까요?",
-          "answer": "1번 소득공제",
+          "question": "동지는 일년 중 밤이 가장 길고 낮이 가장 짧은 달이다",
+          "answer": "O",
           "pending": false,
           "source": "luckyquiz3"
         }
