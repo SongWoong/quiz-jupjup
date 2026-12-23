@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:42:59.123Z",
+  "generatedAt": "2026-12-23T21:15:23.742Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 74
+      "items": 75
     }
   ],
   "apps": [
@@ -54,18 +54,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 23일",
-      "updatedAt": "2026-12-23T01:01:00.000+09:00",
+      "dateLabel": "12월 24일",
+      "updatedAt": "2026-12-24T01:01:00.000+09:00",
       "items": [
         {
-          "question": "2027 KBO 정규시즌 일정이 확정되었습니다. 다음 중 개막전을 원정 경기로 치르는 구단은 어디일까요?",
-          "answer": "키움 히어로즈",
+          "question": "FA 선수가 원래 소속팀과 계약한 뒤 곧바로 다른 팀으로 옮기는 이적 방식은 무엇일까요?",
+          "answer": "사인 앤드 트레이드",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "이번달 디스커버 소탐생활의 주제이자, 각자의 시간을 존중하면서도 함께하는 즐거움을 느끼는 소셜 트렌드는?",
-          "answer": "사일런트 소셜링",
+          "question": "신한 슈퍼SOL 신규 가입하고 받을 수 있는 포인트는 얼마일까요?",
+          "answer": "1만 포인트",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -94,18 +94,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 23일",
-      "updatedAt": "2026-12-23T01:02:00.000+09:00",
+      "dateLabel": "12월 24일",
+      "updatedAt": "2026-12-24T01:02:00.000+09:00",
       "items": [
         {
-          "question": "아직 늦지 않았어요! 10만원 기부로 세액공제에 답례품 혜택까지 챙길 수 있는 '고향OO기부'! 빈칸에 들어갈 단어는 무엇일까요?",
-          "answer": "사랑",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "안정적인 자산으로 노후를 준비하는 60세 이상을 OO시니어라고 한다.",
-          "answer": "2번 웰스",
+          "question": "집을 선택할 때 익숙한 동네부터 알아보는 것 처럼, 자신에게 익숙한 대상이나 환경을 선호하는 심리를 OO성 편향이라고 한다",
+          "answer": "친숙",
           "pending": false,
           "source": "luckyquiz3"
         }
