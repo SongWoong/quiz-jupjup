@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:39:51.967Z",
+  "generatedAt": "2026-12-24T22:45:55.048Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 76
+      "items": 77
     }
   ],
   "apps": [
@@ -42,6 +42,12 @@
         {
           "question": "크리스마스가 포함된 KBO리그 비활동기간에 야구규약상 금지되는 활동은 무엇일까요?",
           "answer": "구단 주도 합동훈련",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "신한카드 빅데이터연구소의 '빵집 트렌드 분석'에서 '원정형 빵집'과 비교한 빵집의 유형은?",
+          "answer": "단골형 빵집",
           "pending": false,
           "source": "luckyquiz3"
         }
