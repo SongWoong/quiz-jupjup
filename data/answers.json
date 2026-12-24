@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:15:23.742Z",
+  "generatedAt": "2026-12-24T02:27:38.816Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 75
+      "items": 76
     }
   ],
   "apps": [
@@ -97,6 +97,12 @@
       "dateLabel": "12월 24일",
       "updatedAt": "2026-12-24T01:02:00.000+09:00",
       "items": [
+        {
+          "question": "일상 15개 영역의 할인 혜택을 담은 KB PRIME 체크카드! 출시 기념 이벤트의 '혜택 3' 경품이 아닌 것은?",
+          "answer": "포인트리",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
         {
           "question": "집을 선택할 때 익숙한 동네부터 알아보는 것 처럼, 자신에게 익숙한 대상이나 환경을 선호하는 심리를 OO성 편향이라고 한다",
           "answer": "친숙",
