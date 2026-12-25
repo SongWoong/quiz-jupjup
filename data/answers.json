@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:45:55.048Z",
+  "generatedAt": "2026-12-25T02:59:53.532Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,25 +9,19 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 77
+      "items": 76
     }
   ],
   "apps": [
     {
       "id": "cashwalk",
       "label": "캐시워크",
-      "dateLabel": "12월 24일",
-      "updatedAt": "2026-12-24T20:54:00.000+09:00",
+      "dateLabel": "12월 25일",
+      "updatedAt": "2026-12-25T10:54:00.000+09:00",
       "items": [
         {
-          "question": "키움증권 연금저축 첫 거래하면 OOOOOO 또는 ETF 추첨 지급해드려요! 빈칸에 들어갈 말은? (초성힌트: SKㅎㅇㄴㅅ)",
-          "answer": "SK하이닉스",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "푸드루트 항산화 면역 비타민C는 유럽산 비타민C 원료뿐만 아니라 정상적인 면역기능에 필요한 &#x27;OO&#x27;까지 함유하고 있습니다. 빈칸에 들어갈 단어는 무엇일까요? (초성힌트: ㅇㅇ)",
-          "answer": "아연",
+          "question": "★1.15kg 대용량 알룰로스가 병당 9,428원? 커피에도, 요리에도 설탕 대신 달콤함을 더해보세요. 자주 쓰는 알룰로스라면 넉넉한 용량으로 챙길 기회! 🎁캐시딜 키토선생 연말 빅세일 종료 임박·10% 쿠폰까지 당신의 행복을 찾아줄 프리미엄 원료의 OOO O, 리얼마이즈 알룰로스를 만나보세요! OOOO은 무엇일까요? (초성힌트 : ㄱㄱㅎㄷ)",
+          "answer": "건강한당",
           "pending": false,
           "source": "luckyquiz3"
         }
