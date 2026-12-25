@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:59:53.532Z",
+  "generatedAt": "2026-12-25T10:17:18.312Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 76
+      "items": 77
     }
   ],
   "apps": [
@@ -67,6 +67,12 @@
       "dateLabel": "12월 25일",
       "updatedAt": "2026-12-25T01:02:00.000+09:00",
       "items": [
+        {
+          "question": "'KB Pay 첫만남 기념' 이벤트에서 최초 신규가입 고객에게 제공하는 혜택은 무엇일까요?",
+          "answer": "메가MGC커피(HOT) 아메리카노",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
         {
           "question": "메리 크리스마스! 크리스마스 트리 장식에 자주 사용되는 식물은 무엇일까요?",
           "answer": "전나무",
