@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:17:18.312Z",
+  "generatedAt": "2026-12-25T17:39:29.153Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 77
+      "items": 78
     }
   ],
   "apps": [
@@ -17,11 +17,17 @@
       "id": "cashwalk",
       "label": "캐시워크",
       "dateLabel": "12월 25일",
-      "updatedAt": "2026-12-25T10:54:00.000+09:00",
+      "updatedAt": "2026-12-25T20:54:00.000+09:00",
       "items": [
         {
           "question": "★1.15kg 대용량 알룰로스가 병당 9,428원? 커피에도, 요리에도 설탕 대신 달콤함을 더해보세요. 자주 쓰는 알룰로스라면 넉넉한 용량으로 챙길 기회! 🎁캐시딜 키토선생 연말 빅세일 종료 임박·10% 쿠폰까지 당신의 행복을 찾아줄 프리미엄 원료의 OOO O, 리얼마이즈 알룰로스를 만나보세요! OOOO은 무엇일까요? (초성힌트 : ㄱㄱㅎㄷ)",
           "answer": "건강한당",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "AGE20S에센스 커버 팩트 로얄골드 홀리데이에디션 본품1개+리필2개(14g) 33,900원+(밀착퍼프5매입+클렌징티슈10장+쇼핑백 증정)+무료배송! 로얄골드 커버팩트는 ○○% 로얄 트리플 에센스 함유로차원이 다른 보습감을 보여줍니다. 스킨케어링 보습 성분으로 100시간 보습 유지 및 리프팅 커버 지속 효과까지 확인해보세요.",
+          "answer": "75",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -30,18 +36,12 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 25일",
-      "updatedAt": "2026-12-25T01:01:00.000+09:00",
+      "dateLabel": "12월 26일",
+      "updatedAt": "2026-12-26T01:01:00.000+09:00",
       "items": [
         {
-          "question": "크리스마스가 포함된 KBO리그 비활동기간에 야구규약상 금지되는 활동은 무엇일까요?",
-          "answer": "구단 주도 합동훈련",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "신한카드 빅데이터연구소의 '빵집 트렌드 분석'에서 '원정형 빵집'과 비교한 빵집의 유형은?",
-          "answer": "단골형 빵집",
+          "question": "2026년 12월 KT 위즈가 총액 100만 달러에 영입을 발표한 메이저리그 올스타 출신 우완 투수는 누구일까요?",
+          "answer": "마이클 로렌젠",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -64,18 +64,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 25일",
-      "updatedAt": "2026-12-25T01:02:00.000+09:00",
+      "dateLabel": "12월 26일",
+      "updatedAt": "2026-12-26T01:02:00.000+09:00",
       "items": [
         {
-          "question": "'KB Pay 첫만남 기념' 이벤트에서 최초 신규가입 고객에게 제공하는 혜택은 무엇일까요?",
-          "answer": "메가MGC커피(HOT) 아메리카노",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "메리 크리스마스! 크리스마스 트리 장식에 자주 사용되는 식물은 무엇일까요?",
-          "answer": "전나무",
+          "question": "펫보험 가입 대상이 아닌 것은 무엇일까요?",
+          "answer": "반려새",
           "pending": false,
           "source": "luckyquiz3"
         }
