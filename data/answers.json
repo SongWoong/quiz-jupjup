@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:16:05.093Z",
+  "generatedAt": "2026-12-26T20:47:33.209Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 80
+      "items": 81
     }
   ],
   "apps": [
@@ -38,6 +38,12 @@
           "answer": "양의지",
           "pending": false,
           "source": "luckyquiz3"
+        },
+        {
+          "question": "카드 발급 없이 계좌로 결제할 수 있는 이 서비스의 이름은 무엇일까요?",
+          "answer": "오픈뱅킹",
+          "pending": false,
+          "source": "luckyquiz3"
         }
       ]
     },
@@ -58,18 +64,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 26일",
-      "updatedAt": "2026-12-26T01:02:00.000+09:00",
+      "dateLabel": "12월 27일",
+      "updatedAt": "2026-12-27T01:02:00.000+09:00",
       "items": [
         {
-          "question": "자신의 수능 점수를 입력하면 무료로 정시 지원선 확인이 가능한 내일교육의 무료 합격 예측 프로그램 이름은?",
-          "answer": "초간편 합격췍",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "펫보험 가입 대상이 아닌 것은 무엇일까요?",
-          "answer": "반려새",
+          "question": "내가 원하는 정보만 골라서 받아들이는 경향을 무엇이라고 할까요?",
+          "answer": "확증편향",
           "pending": false,
           "source": "luckyquiz3"
         }
