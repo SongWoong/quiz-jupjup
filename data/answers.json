@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:44:56.636Z",
+  "generatedAt": "2026-12-26T16:16:05.093Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -30,18 +30,12 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 26일",
-      "updatedAt": "2026-12-26T01:01:00.000+09:00",
+      "dateLabel": "12월 27일",
+      "updatedAt": "2026-12-27T01:01:00.000+09:00",
       "items": [
         {
-          "question": "2026년 12월 KT 위즈가 총액 100만 달러에 영입을 발표한 메이저리그 올스타 출신 우완 투수는 누구일까요?",
-          "answer": "마이클 로렌젠",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "CU 매장에서 신한 슈퍼SOL/SOL페이로 결제 시, get 핫아메리카노L 500원 할인 혜택을 받을 수 있는 타임할인 운영 시간은 언제일까요?",
-          "answer": "오전 6시 ~ 오전 10시",
+          "question": "2026시즌 종료 후 FA 계약으로 팀을 옮기지 않은 선수는 누구일까요?",
+          "answer": "양의지",
           "pending": false,
           "source": "luckyquiz3"
         }
