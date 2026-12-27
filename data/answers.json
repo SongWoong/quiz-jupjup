@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:27:55.289Z",
+  "generatedAt": "2026-12-27T19:38:36.677Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -36,18 +36,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 27일",
-      "updatedAt": "2026-12-27T01:01:00.000+09:00",
+      "dateLabel": "12월 28일",
+      "updatedAt": "2026-12-28T01:01:00.000+09:00",
       "items": [
         {
-          "question": "2026시즌 종료 후 FA 계약으로 팀을 옮기지 않은 선수는 누구일까요?",
-          "answer": "양의지",
+          "question": "일본 프로야구 센트럴리그 소속 구단이 아닌 곳은 어디일까요?",
+          "answer": "닛폰햄 파이터스",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "카드 발급 없이 계좌로 결제할 수 있는 이 서비스의 이름은 무엇일까요?",
-          "answer": "오픈뱅킹",
+          "question": "신한 SOL페이 고향사랑기부에서 전남 광주 남구에 10만원을 기부하면 받을 수 있는 마이신한포인트는 얼마일까요?",
+          "answer": "2만P",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -70,18 +70,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 27일",
-      "updatedAt": "2026-12-27T01:02:00.000+09:00",
+      "dateLabel": "12월 28일",
+      "updatedAt": "2026-12-28T01:02:00.000+09:00",
       "items": [
         {
-          "question": "KB Pay 여행 유심사 해외데이터 50% 할인 이벤트는 12월 며칠까지 진행될까요?",
-          "answer": "31일",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "내가 원하는 정보만 골라서 받아들이는 경향을 무엇이라고 할까요?",
-          "answer": "확증편향",
+          "question": "사람처럼 움직이는 로봇을 무엇이라고 할까요?",
+          "answer": "휴머노이드",
           "pending": false,
           "source": "luckyquiz3"
         }
