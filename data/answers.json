@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:04:20.461Z",
+  "generatedAt": "2026-12-28T16:24:01.480Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 78
+      "items": 75
     }
   ],
   "apps": [
@@ -17,7 +17,7 @@
       "id": "cashwalk",
       "label": "캐시워크",
       "dateLabel": "12월 28일",
-      "updatedAt": "2026-12-28T14:54:00.000+09:00",
+      "updatedAt": "2026-12-28T20:54:00.000+09:00",
       "items": [
         {
           "question": "추워서 더 챙기기 싫은 야채, 억지로 먹는것도 억울한데 심지어 비싸다구요? 샐러드 한그릇 값으로 한달 내내 맛있게 챙겨드릴게요!🧡소휘 샐러드 구미🧡 다가오는 새해엔 1알 400원으로 가볍게 관리 시작하세요! 진짜 야채 6.9배 찐하게 농축해 핵심OO로 90% 꽉-채운 상큼쫀득 구미 1알! 여기서 OO은? (힌트 : ㅇㄹ)",
@@ -54,24 +54,36 @@
           "answer": "14940",
           "pending": false,
           "source": "luckyquiz3"
+        },
+        {
+          "question": "키움증권에서는 중개형ISA를 첫 계좌개설하면 현금 00000원을 드립니다. 00000에 들어갈 숫자는?",
+          "answer": "15000",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "콜게이트 고불소 충치예방 치약의 불소 함량은 OOOOppm입니다. 175g 쿨민트 3개+레귤러 3개, 총 6개 혼합구성을 행사가 23,600원에 만나보세요. 사은품과 무료배송 혜택까지! 빈칸에 들어갈 숫자는 무엇일까요?",
+          "answer": "1450",
+          "pending": false,
+          "source": "luckyquiz3"
         }
       ]
     },
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 28일",
-      "updatedAt": "2026-12-28T01:01:00.000+09:00",
+      "dateLabel": "12월 29일",
+      "updatedAt": "2026-12-29T01:01:00.000+09:00",
       "items": [
         {
-          "question": "일본 프로야구 센트럴리그 소속 구단이 아닌 곳은 어디일까요?",
-          "answer": "닛폰햄 파이터스",
+          "question": "붉은 실밥이 둘러진 흰색 야구공 모양 얼굴로 유명한 미스터 메트를 마스코트로 둔 MLB 구단은?",
+          "answer": "뉴욕 메츠",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "신한 SOL페이 고향사랑기부에서 전남 광주 남구에 10만원을 기부하면 받을 수 있는 마이신한포인트는 얼마일까요?",
-          "answer": "2만P",
+          "question": "국가별 해외이용 혜택과 편의서비스 등을 안내하는 신한카드 해외 메뉴의 이름은 무엇일까요?",
+          "answer": "해외 혜택",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -112,18 +124,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 28일",
-      "updatedAt": "2026-12-28T01:02:00.000+09:00",
+      "dateLabel": "12월 29일",
+      "updatedAt": "2026-12-29T01:02:00.000+09:00",
       "items": [
         {
-          "question": "2027년 나의 운세가 궁금하다면? 'KB스타뱅킹'에서 재미로 즐길 수 있는 운세서비스의 이름은 무엇일까요?",
-          "answer": "운세상점",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "사람처럼 움직이는 로봇을 무엇이라고 할까요?",
-          "answer": "휴머노이드",
+          "question": "국민연금 가입 기간이 10년 이상이면 지급개시연령 이후부터 평생 매월 받을 수 있는 연금은 무엇일까요?",
+          "answer": "2번 노령연금",
           "pending": false,
           "source": "luckyquiz3"
         }
