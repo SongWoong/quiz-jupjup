@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:08:55.230Z",
+  "generatedAt": "2026-12-29T23:27:45.173Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 75
+      "items": 76
     }
   ],
   "apps": [
@@ -36,6 +36,12 @@
         {
           "question": "KBO리그 공식 야구규칙에서 홈에서 1루까지 거리는 얼마일까요? 소수점 이하를 제외한 거리입니다.",
           "answer": "27미터",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
+        {
+          "question": "신한 SOL페이 운세타로 서비스에서 볼 수 없는 운세는 무엇일까요?",
+          "answer": "반려동물 운세",
           "pending": false,
           "source": "luckyquiz3"
         }
