@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:59:48.534Z",
+  "generatedAt": "2026-12-29T08:11:27.557Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 75
+      "items": 76
     }
   ],
   "apps": [
@@ -127,6 +127,12 @@
       "dateLabel": "12월 29일",
       "updatedAt": "2026-12-29T01:02:00.000+09:00",
       "items": [
+        {
+          "question": "KB Pay 쇼핑 매일10시 '굿바이 2026' 농협안 심한우 1등급 모음전에서 업진살 400G 가격은?",
+          "answer": "29,610원",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
         {
           "question": "국민연금 가입 기간이 10년 이상이면 지급개시연령 이후부터 평생 매월 받을 수 있는 연금은 무엇일까요?",
           "answer": "2번 노령연금",
