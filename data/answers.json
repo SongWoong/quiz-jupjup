@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:06:35.831Z",
+  "generatedAt": "2026-12-30T20:44:48.296Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 76
+      "items": 79
     }
   ],
   "apps": [
@@ -30,18 +30,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "12월 30일",
-      "updatedAt": "2026-12-30T01:01:00.000+09:00",
+      "dateLabel": "12월 31일",
+      "updatedAt": "2026-12-31T01:01:00.000+09:00",
       "items": [
         {
-          "question": "KBO리그 공식 야구규칙에서 홈에서 1루까지 거리는 얼마일까요? 소수점 이하를 제외한 거리입니다.",
-          "answer": "27미터",
+          "question": "다음 중 좌우 펜스가 다르게 설계된 비대칭 구조가 특징인 KBO리그 홈구장은 어디일까요?",
+          "answer": "대전 한화생명 볼파크",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "신한 SOL페이 운세타로 서비스에서 볼 수 없는 운세는 무엇일까요?",
-          "answer": "반려동물 운세",
+          "question": "무료로 중·장년층의 금융 사고를 예방해 주는 '지켜드림' 서비스가 어떤 피해 유형을 막아 주는지 묻고 있어요.",
+          "answer": "카드 분실 및 피싱(금융) 피해",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -64,18 +64,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "12월 30일",
-      "updatedAt": "2026-12-30T01:02:00.000+09:00",
+      "dateLabel": "12월 31일",
+      "updatedAt": "2026-12-31T01:02:00.000+09:00",
       "items": [
         {
-          "question": "KB Pay 쇼핑에서 준비한 2026년 연말결산 기획전 이름은 무엇일까요?",
-          "answer": "굿바이 2026",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "한 계좌에서 다양한 금융상품을 운용 지시할 수 있는 신탁형 ISA를 O년 이상 유지하면 세제 혜택을 받을 수 있다",
-          "answer": "3번 3",
+          "question": "한 해를 보내고 새해를 맞이한다는 의미의 사자성어는 무엇일까요?",
+          "answer": "1번 송구영신",
           "pending": false,
           "source": "luckyquiz3"
         }
