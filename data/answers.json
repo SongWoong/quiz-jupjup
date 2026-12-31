@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:44:48.296Z",
+  "generatedAt": "2026-12-31T01:39:15.602Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 79
+      "items": 80
     }
   ],
   "apps": [
@@ -67,6 +67,12 @@
       "dateLabel": "12월 31일",
       "updatedAt": "2026-12-31T01:02:00.000+09:00",
       "items": [
+        {
+          "question": "새해 휴가 계획, 미리 세워 볼까요? 2027년 주 5일 근무 기준, 연차 없이 3일 이상 쉬는 연휴는 몇 번일까요?",
+          "answer": "10번",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
         {
           "question": "한 해를 보내고 새해를 맞이한다는 의미의 사자성어는 무엇일까요?",
           "answer": "1번 송구영신",
