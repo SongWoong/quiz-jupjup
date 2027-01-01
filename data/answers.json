@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:45:17.632Z",
+  "generatedAt": "2027-01-01T22:10:48.973Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 79
+      "items": 80
     }
   ],
   "apps": [
@@ -42,18 +42,18 @@
     {
       "id": "shinhan",
       "label": "신한",
-      "dateLabel": "1월 1일",
-      "updatedAt": "2027-01-01T01:01:00.000+09:00",
+      "dateLabel": "1월 2일",
+      "updatedAt": "2027-01-02T01:01:00.000+09:00",
       "items": [
         {
-          "question": "야구에서 수비 포지션 번호가 1번인 포지션은 어디일까요?",
-          "answer": "투수",
+          "question": "2027년은 육십간지로 정미년입니다. 붉은 O의 해라고 불리는 2027년을 상징하는 동물은?",
+          "answer": "양",
           "pending": false,
           "source": "luckyquiz3"
         },
         {
-          "question": "오늘은 신한 SOL페이 땡겨요 Day! 최대 13,000원 할인받을 수 있는 오늘의 땡데이 브랜드는 무엇일까요?",
-          "answer": "bhc",
+          "question": "신한SOL페이 퀴즈팡팡 던킨 결제 시 받을 수 있는 마이샵 쿠폰 혜택 금액은?",
+          "answer": "5천원",
           "pending": false,
           "source": "luckyquiz3"
         }
@@ -136,18 +136,12 @@
     {
       "id": "kbpay",
       "label": "KB Pay",
-      "dateLabel": "1월 1일",
-      "updatedAt": "2027-01-01T01:02:00.000+09:00",
+      "dateLabel": "1월 2일",
+      "updatedAt": "2027-01-02T01:02:00.000+09:00",
       "items": [
         {
-          "question": "2027년 소비 트렌드 중 시간과 노력 대비 얻을 수 있는 만족과 효용을 중요하게 생각하는 키워드는 무엇일까요?",
-          "answer": "라이프 ROI",
-          "pending": false,
-          "source": "luckyquiz3"
-        },
-        {
-          "question": "2027년 휴일은 총 며칠일까요??",
-          "answer": "119일",
+          "question": "올해부터 OO세가 되는 청년의 국민연금 첫 보험료 1개월분을 국가가 지원하는 제도가 시행된다",
+          "answer": "1번 18세",
           "pending": false,
           "source": "luckyquiz3"
         }
