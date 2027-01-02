@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:10:48.973Z",
+  "generatedAt": "2027-01-02T03:20:41.700Z",
   "sources": [
     {
       "name": "oneuljupjup",
@@ -9,7 +9,7 @@
     {
       "name": "luckyquiz3",
       "ok": true,
-      "items": 80
+      "items": 81
     }
   ],
   "apps": [
@@ -139,6 +139,12 @@
       "dateLabel": "1월 2일",
       "updatedAt": "2027-01-02T01:02:00.000+09:00",
       "items": [
+        {
+          "question": "KB Pay 쇼핑 「매일10시」에서 할인 판매 중인 테크 액체세제(1.8L×4개)의 특가는 얼마일까요?",
+          "answer": "15,900원",
+          "pending": false,
+          "source": "luckyquiz3"
+        },
         {
           "question": "올해부터 OO세가 되는 청년의 국민연금 첫 보험료 1개월분을 국가가 지원하는 제도가 시행된다",
           "answer": "1번 18세",
